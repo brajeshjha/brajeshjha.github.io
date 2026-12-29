@@ -1,567 +1,128 @@
 <!DOCTYPE html>
-
-<html class="no-js" lang="en">
-
+<html lang="en">
 <head>
-   <!-- Global site tag (gtag.js) - Google Analytics -->
-   <script async src="https://www.googletagmanager.com/gtag/js?id=UA-139851475-1"></script>
-   <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag() { dataLayer.push(arguments); }
-      gtag('js', new Date());
-
-      gtag('config', 'UA-139851475-1');
-   </script>
-
-
-   <!--- Basic Page Needs
-   ================================================== -->
-   <meta charset="utf-8">
-   <title>Brajesh Jha | Profile</title>
-   <meta name="description" content="">
-   <meta name="author" content="">
-
-   <!-- Mobile Specific Metas
-   ================================================== -->
-   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-
-   <!-- CSS
-    ================================================== -->
-   <link rel="stylesheet" href="css/default.css">
-   <link rel="stylesheet" href="css/layout.css">
-   <link rel="stylesheet" href="css/magnific-popup.css">
-
-   <!-- Script
-   ================================================== -->
-   <script src="js/modernizr.js"></script>
-
-   <!-- Favicons
-	================================================== -->
-   <link rel="shortcut icon" href="favicon.png">
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brajesh Jha | Senior Software Engineer, Development and SRE</title>
+<meta name="description" content="Brajesh Jha is a software engineer with 8 years of experience in Java backend development and site reliability engineering.">
+<link rel="shortcut icon" href="favicon.png">
+<style>
+@font-face{font-family:OS;src:url(css/fonts/opensans/OpenSans-Regular-webfont.woff);font-weight:400}
+@font-face{font-family:OS;src:url(css/fonts/opensans/OpenSans-Bold-webfont.woff);font-weight:700}
+:root{--bg:#fff;--soft:#eef4fa;--ink:#1c2733;--mute:#566573;--navy:#163a5c;--blue:#1f69ad;--line:#d5e0ea}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1a25;--soft:#172635;--ink:#e6edf3;--mute:#a3b3c2;--navy:#cfe3f6;--blue:#7ab8f0;--line:#2a3d50}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font:16px/1.65 OS,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+a{color:var(--blue)}
+.w{max-width:1000px;margin:auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .w{display:flex;gap:6px 22px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px;font-size:15px}
+nav a{text-decoration:none;color:var(--mute)}
+nav a:hover{color:var(--blue)}
+nav a:first-child{font-weight:700;color:var(--navy);margin-right:auto}
+.hero{background:#12304d;color:#fff}
+.hero .w{display:flex;gap:48px;align-items:center;justify-content:space-between;padding-top:72px;padding-bottom:72px}
+.hero img{width:210px;height:250px;object-fit:cover;object-position:top;border-radius:14px;flex:none}
+h1{font-size:clamp(38px,7vw,60px);line-height:1.1;letter-spacing:-.02em}
+.role{font-size:20px;font-weight:700;color:#9fcdf5;margin:12px 0 16px}
+.hero p{max-width:56ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btns a{padding:10px 20px;border-radius:8px;border:1px solid #6d9cc6;color:#fff;text-decoration:none;font-weight:700;font-size:15px}
+.btns a:hover,.btns .p{background:#fff;color:#12304d}
+[hidden]{display:none!important}
+section{padding:60px 0;border-bottom:1px solid var(--line)}
+h2{font-size:28px;line-height:1.25;color:var(--navy);margin-bottom:24px}
+h3{font-size:19px;line-height:1.35;color:var(--navy)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.box{background:var(--soft);border-radius:12px;padding:26px}
+ul{padding-left:19px;margin-top:10px}
+li{margin:7px 0}
+.job{display:grid;grid-template-columns:190px 1fr;gap:28px;padding:24px 0;border-top:1px solid var(--line)}
+.job:first-of-type{border:0;padding-top:0}
+.meta{color:var(--mute);font-size:15px}
+.co{color:var(--blue);font-weight:700}
+dl{display:grid;grid-template-columns:190px 1fr;gap:0 28px}
+dt,dd{padding:11px 0;border-top:1px solid var(--line);margin:0}
+dt{font-weight:700;color:var(--navy)}
+footer{padding:28px 0;color:var(--mute);font-size:14px}
+@media(max-width:720px){.hero .w{flex-direction:column-reverse;align-items:flex-start;gap:28px;padding-top:44px;padding-bottom:48px}.hero img{width:130px;height:155px}.two{grid-template-columns:1fr}.job,dl{grid-template-columns:1fr;gap:6px}dd{border:0;padding-top:0}dt{padding-bottom:0}section{padding:44px 0}nav a:first-child{width:100%}}
+</style>
 </head>
-
 <body>
-
-   <!-- Header
-   ================================================== -->
-   <header id="home">
-
-      <nav id="nav-wrap">
-
-         <a class="mobile-btn" href="#nav-wrap" title="Show navigation">Show navigation</a>
-         <a class="mobile-btn" href="#" title="Hide navigation">Hide navigation</a>
-
-         <ul id="nav" class="nav">
-            <li class="current"><a class="smoothscroll" href="#home">Home</a></li>
-            <li><a class="smoothscroll" href="#about">About</a></li>
-            <li><a class="smoothscroll" href="#resume">Resume</a></li>
-            <li><a class="smoothscroll" href="#portfolio">Works</a></li>
-            <li><a class="smoothscroll" href="#contact">Contact</a></li>
-         </ul> <!-- end #nav -->
-
-      </nav> <!-- end #nav-wrap -->
-
-      <div class="row banner">
-         <div class="banner-text">
-            <br><br><br>
-            <h1>Hello!</h1>
-            <h1 class="responsive-headline">I'm Brajesh Jha.</h1>
-            <h2><span>Power Programmer at Infosys</span> </h2>
-            <hr />
-            <h3><a class="smoothscroll" href="#about"> start scrolling</a>
-               and explore </h3>
-
-         </div>
-      </div>
-
-      <p class="scrolldown">
-         <a class="smoothscroll" href="#about"><i class="icon-down-circle"></i></a>
-      </p>
-
-   </header> <!-- Header End -->
-
-
-   <!-- About Section
-   ================================================== -->
-   <section id="about">
-
-      <div class="row">
-
-         <div class="three columns">
-
-            <img class="profile-pic" src="images/profile.jpg" alt="" />
-
-         </div>
-
-         <div class="nine columns main-col">
-
-            <h2>About Me</h2>
-
-            <p>I have serious passion for developing Web Apps for dynamic user experiences.
-               I love discovering new ideas and implementing them.
-               Thing which I hate the most is bug, and thing which I like the most is fixing the bugs.
-               <br><br>
-               I am currently working as a Power Programmer at Infosys Limilted in STG Unit, taking
-               care of the whole process from Design, Development and Test different applications.
-               I have been learning new technologies and techniques to develop secure, reliable, scalable and efficient applications.
-               <br><br>
-               Let's make something special!
-            </p>
-
-            <div class="row">
-
-
-
-               <div class="columns download">
-                  <p>
-                     <a href="https://github.com/brajeshjha/brajeshjha.github.io/raw/master/Brajesh_Resume.pdf"
-                        class="button"><i class="fa fa-download"></i>Download Resume</a>
-                  </p>
-               </div>
-		    
-            </div> <!-- end row -->
-
-         </div> <!-- end .main-col -->
-
-      </div>
-
-   </section> <!-- About Section End-->
-
-   <!-- Resume Section
-   ================================================== -->
-   <section id="resume">
-
-      <!-- Education
-      ----------------------------------------------- -->
-      <div class="row education">
-
-         <div class="three columns header-col">
-            <h1><span>Education</span></h1>
-         </div>
-
-         <div class="nine columns main-col">
-
-            <div class="row item">
-
-               <div class="twelve columns">
-
-                  <h3>Sapthagiri College Of Engineering, Bangalore</h3>
-                  <p class="info">Bachelor of Engineering in Computer Science and Engineering <span>&bull;</span> <em
-                        class="date">August 2014 to June 2018</em></p>
-
-                  <p>
-                     Secured overal 72 % in engineering. I have learnt a lot in this period of my life.
-                     This period taught me how important time is and where to invest your time and where not to.
-                     Being an active sportsperson, I was part of the college Athelete team and led my team at University
-                     Athelete League.
-                  </p>
-
-               </div>
-
-            </div> <!-- item end -->
-
-            <div class="row item">
-
-               <div class="twelve columns">
-
-                  <h3>Woodbine Modern School, Darbhanga</h3>
-                  <p class="info">AISSCE(12th) <span>&bull;</span> <em class="date">May 2011 to April 2013</em></p>
-
-                  <p>
-                     Secured 73 % with highest marks in Physics. This period taught me how logical world is and how to
-                     explore it,
-                     and influenced me to go for engineering.
-                     I learnt solving tough problems during this phase of my life.
-                  </p>
-
-               </div>
-
-            </div> <!-- item end -->
-
-            <div class="row item">
-
-               <div class="twelve columns">
-
-                  <h3>Woodbine Modern School, Darbhanga</h3>
-                  <p class="info">AISSE(10th) <span>&bull;</span> <em class="date">May 2010 to April 2011</em></p>
-
-                  <p>
-                     Secured 10 CGPA with highest marks in Mathematics and I was one of the topper of CBSE Board that
-                     year.
-                     This was the important phase of my life which decided my future.
-                  </p>
-
-               </div>
-
-            </div> <!-- item end -->
-
-         </div> <!-- main-col end -->
-
-      </div> <!-- End Education -->
-
-
-      <!-- Work
-      ----------------------------------------------- -->
-       <div class="row work">
-
-         <div class="three columns header-col">
-            <h1><span>Work</span></h1>
-         </div>
-
-         <div class="nine columns main-col">
-
-            <div class="row item">
-
-               <div class="twelve columns">
-
-                  <h3>Infosys Limited</h3>
-                  <p class="info">Specialist Programmer <span>&bull;</span> <em class="date">November 2020 -
-                        Present</em></p>
-
-                  <p>
-                     Joined Infosys in November 2020 and currently working as Tech Lead for two backend teams. 
-		     Learning and building applications using latest technologies.
-                     Learnt stratgy to talk, present and deal with onsite team member/managers or clients.
-		     Learnt to have high expectation from myself and I fulfil those everyday which I plan for.
-                  </p>
-
-               </div>
-
-	
- 	      <div class="twelve columns">
-
-                  <h3>Cognizant Technology Solutions</h3>
-                  <p class="info">Full Stack Engineer <span>&bull;</span> <em class="date">September 2018 -
-                        November 2020</em></p>
-
-                  <p>
-                     Joined Cognizant in September 2018 and learnt new standards and technologies for developing web
-                     applications.
-                     Met awesome people here and I can say confidently that I have the great start in IT industry and
-                     will possess an awesome career ahead.
-                  </p>
-
-              </div>
-
-		    
-            </div> <!-- item end -->
-
-         </div> <!-- main-col end -->
-
-      </div> <!-- End Work -->	   
-	   
-
-      <!-- Skills
-      ----------------------------------------------- -->
-      <div class="row skill">
-
-         <div class="three columns header-col">
-            <h1><span>Skills</span></h1>
-         </div>
-
-         <div class="nine columns main-col">
-
-            <p>
-            </p>
-            
-            <h2 style="color:#069">Backend</h2><br>
-            <div class="bars">
-               <ul class="skills">
-                  <li><span class="bar-expand java"></span><em>Java</em></li>
-		  <li><span class="bar-expand spring-boot"></span><em>Microservices</em></li>
-		  <li><span class="bar-expand spring-boot"></span><em>Spring Boot</em></li>
-                  <li><span class="bar-expand spring-mvc"></span><em>Spring MVC</em></li>
-                  <li><span class="bar-expand spring-mvc"></span><em>Spring Core</em></li>
-		  <li><span class="bar-expand spring-mvc"></span><em>Apache POI</em></li>
-                  <li><span class="bar-expand spring-mvc"></span><em>Data Structure & Algorithms</em></li>
-                  <li><span class="bar-expand spring-mvc"></span><em>jOOQ</em></li>
-                  <li><span class="bar-expand spring-mvc"></span><em>Liquibase</em></li>                   
-                  <li><span class="bar-expand jpa-hibernate"></span><em>JPA-Hibernate</em></li>
-		  <li><span class="bar-expand jpa-hibernate"></span><em>REST</em></li>
-		  <li><span class="bar-expand spring-mvc"></span><em>Maven</em></li>
-		  <li><span class="bar-expand junit"></span><em>Apache Tomcat</em></li>
-		  <li><span class="bar-expand mysql"></span><em>MySQL</em></li>
-		  <li><span class="bar-expand junit"></span><em>PgAdmin</em></li>
-                  <li><span class="bar-expand junit"></span><em>JUnit</em></li>
-		  <li><span class="bar-expand mysql"></span><em>Integration Test</em></li>
-		  <li><span class="bar-expand junit"></span><em>Contract Test</em></li>
-		  <li><span class="bar-expand junit"></span><em>Testcontainers</em></li>
-                  <li><span class="bar-expand jwt"></span><em>Logger</em></li>
-                  <li><span class="bar-expand junit"></span><em>Postman</em></li>
-                  <li><span class="bar-expand jwt"></span><em>JWT</em></li>      
-               </ul>
-            </div>
-            <h2 style="color:#069">DevOps Tool</h2><br>
-            <div class="bars">
-               <ul class="skills">
-                  <li><span class="bar-expand git"></span><em>Git</em></li>
-                  <li><span class="bar-expand docker"></span><em>Docker</em></li>
-		  <li><span class="bar-expand spring-mvc"></span><em>Azure</em></li>
-		  <li><span class="bar-expand spring-mvc"></span><em>GCP</em></li>
-		  <li><span class="bar-expand spring-mvc"></span><em>AWS</em></li>
-                  <li><span class="bar-expand spring-mvc"></span><em>Jaeger</em></li>
-		  <li><span class="bar-expand spring-mvc"></span><em>SonarQube</em></li>
-                  <li><span class="bar-expand spring-mvc"></span><em>Whitesource</em></li>		   
-		  <li><span class="bar-expand spring-mvc"></span><em>Postman</em></li>
-                  <li><span class="bar-expand spring-mvc"></span><em>CI-CD</em></li>                 
-               </ul>
-
-            </div><!-- end skill-bars -->
-	    <h2 style="color:#069">Frontend</h2><br>
-            <div class="bars">
-               <ul class="skills">
-                  <li><span class="bar-expand angular"></span><em>Angular</em></li>
-                  <li><span class="bar-expand ts"></span><em>TypeScript</em></li>
-                  <li><span class="bar-expand html5"></span><em>HTML5</em></li>
-                  <li><span class="bar-expand css3"></span><em>CSS3</em></li>
-                  <li><span class="bar-expand bootstrap"></span><em>Bootstrap</em></li>
-                  <li><span class="bar-expand protractor"></span><em>Protractor</em></li>
-                  <!--<li><span class="bar-expand karma"></span><em>Karma</em></li>-->
-               </ul>
-            </div>
-         </div> <!-- main-col end -->
-
-      </div> <!-- End skills -->
-
-   </section> <!-- Resume Section End-->
-
-
-   <!-- Portfolio Section
-   ================================================== -->
-   <section id="portfolio">
-
-      <div class="row">
-
-         <div class="twelve columns collapsed">
-
-            <h1>Check Out Some of My Works.</h1>
-
-            <!-- portfolio-wrapper -->
-            <div id="portfolio-wrapper" class="bgrid-quarters s-bgrid-thirds cf">
-
-               <div class="columns portfolio-item">
-                  <div class="item-wrap">
-
-                     <a href="#modal-01" title="">
-                        <img alt="" src="images/portfolio/movie.jpg">
-                        <div class="overlay">
-                           <div class="portfolio-item-meta">
-                              <h5>Movie Cruiser</h5>
-                              <p>End-To-End Development</p>
-                           </div>
-                        </div>
-
-                     </a>
-
-                  </div>
-               </div> <!-- item end -->
-
-               <div class="columns portfolio-item">
-                  <div class="item-wrap">
-
-                     <a href="#modal-02" title="">
-                        <img alt="" src="images/portfolio/muzix.jpg">
-                        <div class="overlay">
-                           <div class="portfolio-item-meta">
-                              <h5>Muzix Player</h5>
-                              <p>End-To-End Development</p>
-                           </div>
-                        </div>
-
-                     </a>
-
-                  </div>
-               </div> <!-- item end -->
-
-               <!--
-               <div class="columns portfolio-item">
-                  <div class="item-wrap">
-
-                     <a href="#modal-03" title="">
-                        <img alt="" src="images/portfolio/food.jpg">
-                        <div class="overlay">
-                           <div class="portfolio-item-meta">
-                              <h5>DoonFood</h5>
-                              <p>Web Development</p>
-                           </div>
-                        </div>
-                        
-                     </a>
-
-                  </div>
-               </div> <!-- item end -->
-
-
-            </div> <!-- portfolio-wrapper end -->
-
-         </div> <!-- twelve columns end -->
-
-
-         <!-- Modal Popup
-	      --------------------------------------------------------------- -->
-
-         <div id="modal-01" class="popup-modal mfp-hide">
-
-            <img class="scale-with-grid" src="images/portfolio/modals/movie.jpg" alt="" />
-
-            <div class="description-box">
-               <h4>Movie Cruiser</h4>
-               <p>
-                  Its movie cruiser website. Here user can search movies by name and can see the
-                  profile of the movies and add favourite movie to his/her watchlist. User can update
-                  comments on movies and can also delete movies from watchlist.
-               </p>
-               <span class="categories"><i class="fa fa-tag"></i>End-To-End Development</span>
-            </div>
-
-            <div class="link-box">
-               <a href="https://github.com/brajeshjha/MovieCruiser">Details (GITHUB Link)</a>
-               <a class="popup-modal-dismiss">Close</a>
-            </div>
-
-         </div><!-- modal-01 End -->
-
-         <div id="modal-02" class="popup-modal mfp-hide">
-
-            <img class="scale-with-grid" src="images/portfolio/modals/muzix.jpg" alt="" />
-
-            <div class="description-box">
-               <h4>Muzix Player</h4>
-               <p>
-                  Its a music player website. Here User can search for his favourite music track,
-                  can view popular music tracks, can add them to his/her playlist and delete from
-                  playlist.
-               </p>
-               <span class="categories"><i class="fa fa-tag"></i>End-To-End Development</span>
-            </div>
-
-            <div class="link-box">
-               <a href="https://github.com/brajeshjha/Muzix">Details (GITHUB Link)</a>
-               <a class="popup-modal-dismiss">Close</a>
-            </div>
-
-         </div><!-- modal-02 End -->
-
-         <!--
-         <div id="modal-03" class="popup-modal mfp-hide">
-
-            <img class="scale-with-grid" src="images/portfolio/modals/food.jpg" alt="" />
-
-            <div class="description-box">
-               <h4>DoonFood</h4>
-               <p>
-                  Its a food ordering website. Here user can see the menu of diverse foods and add the favourite 
-                  food to his/her cart and place order to have delicious food at the doorstep.
-               </p>
-               <span class="categories"><i class="fa fa-tag"></i>Web Development</span>
-            </div>
-
-            <div class="link-box">
-               <a href="https://github.com/brajeshjha/DoonFood">Details (GITHUB Link)</a>
-               <a class="popup-modal-dismiss">Close</a>
-            </div>
-
-         </div><!-- modal-03 End -->
-
-      </div> <!-- row End -->
-
-   </section> <!-- Portfolio Section End-->
-
-
-   <!-- Contact Section
-   ================================================== -->
-   <section id="contact">
-
-      <div class="row section-head">
-
-         <div class="two columns header-col">
-
-            <h1><span>Get In Touch.</span></h1>
-
-         </div>
-
-         <div class="ten columns">
-
-            <p class="lead">
-               Wanna choose me for your project? Call me or send me an email.
-               <br>I will be right back to you ASAP!
-            </p>
-
-         </div>
-
-      </div>
-
-      <div class="row">
-
-         <div class="eight columns">
-
-            <div class="columns contact-details">
-
-               <h2>Contact Details</h2>
-               <p class="address">
-                  <span>Brajesh Jha</span><br>
-                  <i class="fa fa-mobile"></i><span><a href="tel:+919902171840"> (+91) 99021 71840</a></span><br>
-                  <i class="fa fa-envelope"></i><span><a href="mailto:brajeshjha1912@gmail.com">
-                        brajeshjha1912@gmail.com </a></span>
-               </p>
-
-            </div>
-
-         </div>
-
-      </div>
-
-   </section> <!-- Contact Section End-->
-
-
-   <!-- footer
-   ================================================== -->
-   <footer>
-
-      <div class="row">
-
-         <div class="twelve columns">
-
-            <ul class="social-links">
-               <li><a href="www.linkedin.com/in/brajesh-jha-34a30516b">
-                     <i class="fa fa-linkedin"></i></a></li>
-               <li><a href="https://github.com/brajeshjha">
-                     <i class="fa fa-github"></i></a></li>
-               <li><a href="https://www.facebook.com/jha.brajesh19">
-                     <i class="fa fa-facebook"></i></a></li>
-               <li><a href="https://www.instagram.com/jha.brajesh">
-                     <i class="fa fa-instagram"></i></a></li>
-               <li><a href="https://twitter.com/jha_brajesh19">
-                     <i class="fa fa-twitter"></i></a></li>
-            </ul>
-
-            <ul class="copyright">
-               <li>&copy; Copyright 2020 | Brajesh Jha</li>
-               <li>Designed by Brajesh Jha</li>
-            </ul>
-
-         </div>
-
-         <div id="go-top"><a class="smoothscroll" title="Back to Top" href="#home"><i class="icon-up-open"></i></a>
-         </div>
-
-      </div>
-
-   </footer> <!-- Footer End-->
-
-   <!-- Java Script
-   ================================================== -->
-   <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
-   <script>window.jQuery || document.write('<script src="js/jquery-1.10.2.min.js"><\/script>')</script>
-   <script type="text/javascript" src="js/jquery-migrate-1.2.1.min.js"></script>
-
-   <script src="js/jquery.flexslider.js"></script>
-   <script src="js/waypoints.js"></script>
-   <script src="js/jquery.fittext.js"></script>
-   <script src="js/magnific-popup.js"></script>
-   <script src="js/init.js"></script>
-
+<nav><div class="w"><a href="#top">Brajesh Jha</a><a href="#work">What I do</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#awards">Awards</a><a href="#contact">Contact</a></div></nav>
+<header class="hero" id="top"><div class="w">
+<div>
+<h1>Brajesh Jha</h1>
+<div class="role">Senior Software Engineer: Development and SRE</div>
+<p>I have 8 years of experience in Java backend development and site reliability engineering. At Delta Air Lines, I build services for airline retail, release them and keep them running in production.</p>
+<div class="btns"><a class="p" id="cv" href="Brajesh_Jha_Resume.pdf" hidden>Download resume</a><a href="https://www.linkedin.com/in/jha-brajesh">LinkedIn</a><a href="https://github.com/brajeshjha">GitHub</a><a href="mailto:brajeshjha1912@gmail.com">Email me</a></div>
+</div>
+<img src="images/profile.jpg" alt="Portrait of Brajesh Jha" width="210" height="250">
+</div></header>
+<main>
+<section id="work"><div class="w"><h2>What I do</h2>
+<div class="two">
+<div class="box"><h3>Software development</h3><ul>
+<li>Java and Spring Boot services for cart, checkout and orders</li>
+<li>Serverless, event-driven systems on AWS Lambda, Step Functions, Kafka and DynamoDB</li>
+<li>Python tools and automation</li>
+<li>Strong test coverage, including 96% mutation coverage on a core service</li>
+</ul></div>
+<div class="box"><h3>Site reliability and DevOps</h3><ul>
+<li>A shared CI/CD platform for 35+ services, with pipeline time cut from 16-20 minutes to 3-4</li>
+<li>End-to-end production releases, usually 2-3 every two weeks</li>
+<li>Monitoring and on-call, with monthly alerts down by about 70%</li>
+<li>Multi-region failover, chaos testing and load testing</li>
+</ul></div>
+</div>
+<p style="margin-top:24px">I also use generative AI in both areas, across the development life cycle (AI-DLC). I have created custom AI skills and configured MCP servers.</p>
+</div></section>
+<section id="experience"><div class="w"><h2>Experience</h2>
+<div class="job"><div class="meta">Feb 2023 - Present<br>Bengaluru, India</div><div><h3>Senior Developer (SDE / SRE / DevOps)</h3><div class="co">Delta Air Lines</div><ul>
+<li>Built cart, checkout and order services, and a serverless platform for order events.</li>
+<li>Built the shared GitLab CI/CD platform, with automated rollback and regression checks.</li>
+<li>Own monitoring, releases, compliance scans and vulnerability fixes.</li>
+<li>Rank among the top Git contributors at Delta.</li>
+</ul></div></div>
+<div class="job"><div class="meta">Nov 2020 - Feb 2023<br>Bengaluru, India</div><div><h3>Specialist Programmer (SDE / Technical Lead)</h3><div class="co">Infosys</div><ul>
+<li>Led backend teams of 20+ people on an energy platform with 16+ services.</li>
+<li>Designed and built Spring Boot microservices, and deployed them on GCP and Azure.</li>
+<li>Implemented multitenancy with jOOQ, PostgreSQL and Liquibase.</li>
+</ul></div></div>
+<div class="job"><div class="meta">Sep 2018 - Nov 2020</div><div><h3>Programmer Analyst (SDE / Full Stack)</h3><div class="co">Cognizant</div><ul>
+<li>Built Java, Spring Boot and Angular applications and REST microservices for a telecom client.</li>
+<li>Built a database-auditing solution with Kafka, AWS Lambda and DynamoDB in a client hackathon.</li>
+</ul></div></div>
+</div></section>
+<section id="skills"><div class="w"><h2>Skills</h2><dl>
+<dt>Development</dt><dd>Java, Spring Boot, Python, TypeScript, React, Angular, SQL, REST and GraphQL APIs, microservices, Hibernate/JPA</dd>
+<dt>SRE</dt><dd>Monitoring, on-call, incident response, chaos and load testing, multi-region failover, automated rollback</dd>
+<dt>CI/CD and IaC</dt><dd>GitLab CI/CD, AWS CDK, CloudFormation, ArgoCD, Tekton, Helm, Jenkins, Docker</dd>
+<dt>Cloud and platform</dt><dd>AWS (Lambda, Step Functions, MSK, DynamoDB, API Gateway, Route 53), Kubernetes, OpenShift, GCP, Azure</dd>
+<dt>Observability</dt><dd>Dynatrace, CloudWatch, Sumo Logic, PagerDuty, ServiceNow</dd>
+<dt>Data and testing</dt><dd>PostgreSQL, MySQL, Liquibase, JUnit, Mockito, pytest, mutation testing, SonarQube</dd>
+<dt>Generative AI</dt><dd>AI-DLC, prompt engineering, custom AI skills, MCP servers, Kiro, Amazon Q</dd>
+</dl></div></section>
+<section id="awards"><div class="w"><div class="two">
+<div><h2>Awards</h2><ul>
+<li><b>Delta:</b> Platinum Award (2024), Gold Awards (2024, 2025, 2026), Silver Award (2023), Chairman's Club nominee (2024)</li>
+<li><b>Infosys:</b> Insta Awards (2021, 2022), interview panelist awards (2022)</li>
+<li><b>Cognizant:</b> Above and Beyond Award (2020)</li>
+</ul></div>
+<div><h2>Education and certifications</h2><ul>
+<li>B.E. in Computer Science and Engineering, Visvesvaraya Technological University (2014 - 2018)</li>
+<li>Microsoft Certified: Azure Fundamentals (2022)</li>
+<li>Full Stack Engineer, StackRoute, NIIT (2019)</li>
+</ul></div>
+</div></div></section>
+<section id="contact"><div class="w"><h2>Contact</h2>
+<p>Email: <a href="mailto:brajeshjha1912@gmail.com">brajeshjha1912@gmail.com</a><br>Phone: <a href="tel:+919902171840">+91 99021 71840</a><br>LinkedIn: <a href="https://www.linkedin.com/in/jha-brajesh">linkedin.com/in/jha-brajesh</a></p>
+</div></section>
+</main>
+<footer><div class="w">&copy; 2026 Brajesh Jha</div></footer>
+<script>
+fetch('Brajesh_Jha_Resume.pdf',{method:'HEAD'}).then(function(r){if(r.ok)document.getElementById('cv').hidden=false}).catch(function(){});
+</script>
 </body>
-
 </html>
